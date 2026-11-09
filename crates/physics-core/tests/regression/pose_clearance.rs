@@ -309,3 +309,34 @@ fn extreme_supported_rider_sizes_produce_finite_key_validation() {
         assert!(validation.sample.landmarks.is_finite());
     }
 }
+
+#[test]
+fn short_riders_do_not_conflict_with_the_pedal_they_stand_on() {
+    let mut scenario = load_scenario();
+    scenario.rider.height = 1.5;
+    scenario.rider.mass = 45.0;
+    for (index, key) in scenario.pose_clip.keys.iter().enumerate() {
+        let validation = validate_pose_key(&scenario, index, key.targets.clone());
+        assert!(
+            !validation.conflicts.iter().any(|conflict| {
+                conflict.rider_part.as_deref() == Some("leftShank")
+                    && conflict.bike_part.as_deref() == Some("pedalForward")
+            }),
+            "key {index} conflicts: {:#?}",
+            validation.conflicts
+        );
+    }
+}
+
+#[test]
+fn full_suspension_rear_shock_is_treated_as_a_centre_plane_member() {
+    let mut scenario = load_scenario();
+    scenario.bike.frame_type = physics_core::bike::BikeFlavor::Full;
+    scenario.bike.rear_shock = Some(scenario.bike.fork.clone());
+    let validation = validate_design(&scenario).expect("design validates");
+    assert!(
+        validation.can_solve,
+        "full-suspension conflicts: {:#?}",
+        validation.pose_keys
+    );
+}

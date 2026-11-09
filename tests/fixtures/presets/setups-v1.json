@@ -1,0 +1,154 @@
+[
+  {
+    "id": "setup-first-tabletop",
+    "name": "First tabletop",
+    "tags": ["setup", "beginner", "tabletop"],
+    "note": "Compact rider on the 27.5 dirt jumper, staying centered over a starter tabletop.",
+    "components": {
+      "jump": "jump-starter-tabletop",
+      "rider": "rider-compact",
+      "bike": "bike-dj-275",
+      "movement": "movement-centered"
+    },
+    "entrySpeed": 7.5,
+    "speedWindow": {
+      "minimum": 6.8125,
+      "maximum": 8.1875,
+      "status": "measured",
+      "reason": null
+    }
+  },
+  {
+    "id": "setup-teen-starter",
+    "name": "Teen starter",
+    "tags": ["setup", "beginner", "teen"],
+    "note": "Teen rider on the 26 dirt jumper over the starter tabletop.",
+    "components": {
+      "jump": "jump-starter-tabletop",
+      "rider": "rider-teen",
+      "bike": "bike-dj-26",
+      "movement": "movement-centered"
+    },
+    "entrySpeed": 7.4,
+    "speedWindow": {
+      "minimum": 6.75,
+      "maximum": 7.96875,
+      "status": "measured",
+      "reason": null
+    }
+  },
+  {
+    "id": "setup-reference-session",
+    "name": "Reference session",
+    "tags": ["setup", "tabletop", "reference"],
+    "note": "Tall rider on the reference hardtail over the house reference tabletop.",
+    "components": {
+      "jump": "jump-reference-tabletop",
+      "rider": "rider-tall",
+      "bike": "bike-hardtail-reference",
+      "movement": "movement-centered"
+    },
+    "entrySpeed": 11,
+    "speedWindow": {
+      "minimum": 10.1875,
+      "maximum": 11.8125,
+      "status": "measured",
+      "reason": null
+    }
+  },
+  {
+    "id": "setup-dirt-jump-double",
+    "name": "Dirt jump double",
+    "tags": ["setup", "dirt-jump", "gap"],
+    "note": "Racer on the 26 dirt jumper preloading into an open double.",
+    "components": {
+      "jump": "jump-dirt-double",
+      "rider": "rider-racer",
+      "bike": "bike-dj-26",
+      "movement": "movement-preload"
+    },
+    "entrySpeed": 9.1,
+    "speedWindow": {
+      "minimum": 8.8125,
+      "maximum": 9.375,
+      "status": "measured",
+      "reason": null
+    }
+  },
+  {
+    "id": "setup-stepup-session",
+    "name": "Step-up session",
+    "tags": ["setup", "stepup", "trail"],
+    "note": "Power rider on the trail bike popping up a mellow step-up and absorbing the landing.",
+    "components": {
+      "jump": "jump-mellow-stepup",
+      "rider": "rider-power",
+      "bike": "bike-trail-275",
+      "movement": "movement-pump-landing"
+    },
+    "entrySpeed": 8.4,
+    "speedWindow": {
+      "minimum": 7.84375,
+      "maximum": 8.875,
+      "status": "measured",
+      "reason": null
+    }
+  },
+  {
+    "id": "setup-enduro-stepdown",
+    "name": "Enduro step-down",
+    "tags": ["setup", "stepdown", "enduro"],
+    "note": "Tall rider on the enduro bike preloading off a kicker onto a lower landing.",
+    "components": {
+      "jump": "jump-stepdown",
+      "rider": "rider-tall",
+      "bike": "bike-enduro-29",
+      "movement": "movement-preload"
+    },
+    "entrySpeed": 7.6,
+    "speedWindow": {
+      "minimum": 7.03125,
+      "maximum": 8.21875,
+      "status": "measured",
+      "reason": null
+    }
+  },
+  {
+    "id": "setup-big-line",
+    "name": "Big line tabletop",
+    "tags": ["setup", "tabletop", "big", "enduro"],
+    "note": "Power rider on the enduro bike soaking the lip of the big tabletop.",
+    "components": {
+      "jump": "jump-big-tabletop",
+      "rider": "rider-power",
+      "bike": "bike-enduro-29",
+      "movement": "movement-soak"
+    },
+    "entrySpeed": 11.8,
+    "speedWindow": {
+      "minimum": 11.125,
+      "maximum": 12.40625,
+      "status": "measured",
+      "reason": null
+    }
+  },
+  {
+    "id": "setup-trail-drop",
+    "name": "Trail drop",
+    "tags": ["setup", "drop", "trail"],
+    "note": "Racer on the trail bike soaking a flat roll-off drop.",
+    "components": {
+      "jump": "jump-flat-drop",
+      "rider": "rider-racer",
+      "bike": "bike-trail-275",
+      "movement": "movement-soak"
+    },
+    "entrySpeed": 8,
+    "speedWindow": {
+      "minimum": 7.125,
+      "maximum": 8.625,
+      "status": "measured",
+      "reason": null
+    }
+  }
+]

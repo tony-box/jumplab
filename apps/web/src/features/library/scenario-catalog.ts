@@ -96,7 +96,8 @@ const presetScenarioKeys: Record<PresetCategory, readonly (keyof Scenario)[]> = 
   jump: ["jump", "entry"],
   rider: ["rider"],
   bike: ["bike"],
-  movement: ["poseClip"]
+  movement: ["poseClip"],
+  setup: ["jump", "entry", "rider", "bike", "poseClip"]
 };
 
 /** Scenario sections a preset of this category is allowed to change. */
@@ -115,7 +116,7 @@ export const applyPresetToScenario = (base: Scenario, preset: Preset): Scenario 
       next[key] = mergeDeep(next[key], patch[key]);
     }
   }
-  if (preset.category === "jump") {
+  if (presetScenarioKeys[preset.category].includes("jump")) {
     next.jump = normalizeJump(next.jump as Scenario["jump"]);
   }
   return scenarioSchema.parse(next);
@@ -156,7 +157,7 @@ export const createScenarioCatalog = (
     preset: Preset,
     scenario: Scenario
   ): Promise<EntrySpeedWindowInfo | null> => {
-    if (preset.category !== "jump") {
+    if (preset.category !== "jump" && preset.category !== "setup") {
       return null;
     }
 
@@ -209,20 +210,13 @@ export const createScenarioCatalog = (
 
   const count = async (query: string): Promise<Record<PresetCategory, number>> => {
     const normalized = normalizeQuery(query);
-    return {
-      jump: presets.filter(
-        (preset) => preset.category === "jump" && matchesQuery(preset, normalized)
-      ).length,
-      rider: presets.filter(
-        (preset) => preset.category === "rider" && matchesQuery(preset, normalized)
-      ).length,
-      bike: presets.filter(
-        (preset) => preset.category === "bike" && matchesQuery(preset, normalized)
-      ).length,
-      movement: presets.filter(
-        (preset) => preset.category === "movement" && matchesQuery(preset, normalized)
-      ).length
-    };
+    return Object.fromEntries(
+      presetCategories.map((category) => [
+        category,
+        presets.filter((preset) => preset.category === category && matchesQuery(preset, normalized))
+          .length
+      ])
+    ) as Record<PresetCategory, number>;
   };
 
   const create: ScenarioCatalog["create"] = async (category) => {

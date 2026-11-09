@@ -96,6 +96,198 @@
     }
   },
   {
+    "id": "jump-starter-tabletop",
+    "category": "jump",
+    "name": "Starter tabletop",
+    "tags": ["tabletop", "beginner"],
+    "note": "Low, mellow lip and short deck for first airs.",
+    "patch": {
+      "jump": {
+        "kind": "table",
+        "lipHeight": 0.6,
+        "lipAngle": 0.5,
+        "transitionLength": 2.349790418787564,
+        "gap": 2.5,
+        "stepDelta": 0,
+        "landingAngle": 0.25,
+        "landingLength": 5,
+        "rollout": 5
+      },
+      "entry": {
+        "speed": 7.6,
+        "startX": -5
+      },
+      "name": "Starter tabletop"
+    },
+    "readOnly": true,
+    "speedWindow": {
+      "minimum": 6.84375,
+      "maximum": 8.3125,
+      "status": "measured",
+      "reason": null
+    }
+  },
+  {
+    "id": "jump-dirt-double",
+    "category": "jump",
+    "name": "Dirt jump double",
+    "tags": ["gap", "dirt-jump"],
+    "note": "Open gap between a punchy lip and a steep landing; no deck to case.",
+    "patch": {
+      "jump": {
+        "kind": "gap",
+        "lipHeight": 1.2,
+        "lipAngle": 0.85,
+        "transitionLength": 2.651446465837213,
+        "gap": 4.5,
+        "stepDelta": 0,
+        "landingAngle": 0.45,
+        "landingLength": 5,
+        "rollout": 5
+      },
+      "entry": {
+        "speed": 9.5,
+        "startX": -5
+      },
+      "name": "Dirt jump double"
+    },
+    "readOnly": true,
+    "speedWindow": {
+      "minimum": 8.6875,
+      "maximum": 10.25,
+      "status": "measured",
+      "reason": null
+    }
+  },
+  {
+    "id": "jump-big-tabletop",
+    "category": "jump",
+    "name": "Big tabletop",
+    "tags": ["tabletop", "big"],
+    "note": "Long deck that needs real speed and a committed takeoff.",
+    "patch": {
+      "jump": {
+        "kind": "table",
+        "lipHeight": 1.3,
+        "lipAngle": 0.8,
+        "transitionLength": 3.074789146050844,
+        "gap": 7.5,
+        "stepDelta": 0,
+        "landingAngle": 0.4,
+        "landingLength": 10,
+        "rollout": 6
+      },
+      "entry": {
+        "speed": 11.8,
+        "startX": -6
+      },
+      "name": "Big tabletop"
+    },
+    "readOnly": true,
+    "speedWindow": {
+      "minimum": 11.40625,
+      "maximum": 12.09375,
+      "status": "measured",
+      "reason": null
+    }
+  },
+  {
+    "id": "jump-mellow-stepup",
+    "category": "jump",
+    "name": "Mellow step-up",
+    "tags": ["stepup", "beginner"],
+    "note": "Half-metre step-up with a short gap for learning to boost upward.",
+    "patch": {
+      "jump": {
+        "kind": "stepup",
+        "lipHeight": 1.1,
+        "lipAngle": 0.8,
+        "transitionLength": 2.601744662043022,
+        "gap": 3,
+        "stepDelta": 0.5,
+        "landingAngle": 0.35,
+        "landingLength": 5,
+        "rollout": 5
+      },
+      "entry": {
+        "speed": 8.8,
+        "startX": -5
+      },
+      "name": "Mellow step-up"
+    },
+    "readOnly": true,
+    "speedWindow": {
+      "minimum": 7.875,
+      "maximum": 9.78125,
+      "status": "measured",
+      "reason": null
+    }
+  },
+  {
+    "id": "jump-stepdown",
+    "category": "jump",
+    "name": "Step-down",
+    "tags": ["stepdown", "flow"],
+    "note": "Kicker onto a landing 1.5 m below the lip.",
+    "patch": {
+      "jump": {
+        "kind": "stepdown",
+        "lipHeight": 0.9,
+        "lipAngle": 0.65,
+        "transitionLength": 2.671037226502405,
+        "gap": 4,
+        "stepDelta": -1.5,
+        "landingAngle": 0.45,
+        "landingLength": 6,
+        "rollout": 5
+      },
+      "entry": {
+        "speed": 7.6,
+        "startX": -5
+      },
+      "name": "Step-down"
+    },
+    "readOnly": true,
+    "speedWindow": {
+      "minimum": 7.03125,
+      "maximum": 8.125,
+      "status": "measured",
+      "reason": null
+    }
+  },
+  {
+    "id": "jump-flat-drop",
+    "category": "jump",
+    "name": "Flat drop",
+    "tags": ["drop", "flow"],
+    "note": "Level roll-off onto a steep landing 1.5 m below.",
+    "patch": {
+      "jump": {
+        "kind": "drop",
+        "lipHeight": 1,
+        "lipAngle": 0,
+        "transitionLength": 2,
+        "gap": 2,
+        "stepDelta": -1.5,
+        "landingAngle": 0.5,
+        "landingLength": 6,
+        "rollout": 5
+      },
+      "entry": {
+        "speed": 7.3,
+        "startX": -5
+      },
+      "name": "Flat drop"
+    },
+    "readOnly": true,
+    "speedWindow": {
+      "minimum": 6.65625,
+      "maximum": 7.96875,
+      "status": "measured",
+      "reason": null
+    }
+  },
+  {
     "id": "rider-compact",
     "category": "rider",
     "name": "Compact rider",
@@ -129,6 +321,63 @@
         "armRatio": 0.39,
         "strengthScale": 1.2
       }
+    },
+    "readOnly": true,
+    "speedWindow": null
+  },
+  {
+    "id": "rider-teen",
+    "category": "rider",
+    "name": "Teen rider",
+    "tags": ["rider", "teen", "light"],
+    "note": "Light, shorter rider with reduced strength.",
+    "patch": {
+      "rider": {
+        "height": 1.62,
+        "mass": 48,
+        "legRatio": 0.47,
+        "armRatio": 0.36,
+        "strengthScale": 0.8
+      },
+      "name": "Teen rider setup"
+    },
+    "readOnly": true,
+    "speedWindow": null
+  },
+  {
+    "id": "rider-tall",
+    "category": "rider",
+    "name": "Tall rider",
+    "tags": ["rider", "tall"],
+    "note": "Long-limbed heavier rider with a high centre of mass.",
+    "patch": {
+      "rider": {
+        "height": 1.92,
+        "mass": 90,
+        "legRatio": 0.48,
+        "armRatio": 0.4,
+        "strengthScale": 1.05
+      },
+      "name": "Tall rider setup"
+    },
+    "readOnly": true,
+    "speedWindow": null
+  },
+  {
+    "id": "rider-racer",
+    "category": "rider",
+    "name": "Racer",
+    "tags": ["rider", "racer"],
+    "note": "Lean, strong rider for sharp pumping and pop.",
+    "patch": {
+      "rider": {
+        "height": 1.74,
+        "mass": 66,
+        "legRatio": 0.48,
+        "armRatio": 0.38,
+        "strengthScale": 1.15
+      },
+      "name": "Racer setup"
     },
     "readOnly": true,
     "speedWindow": null
@@ -200,12 +449,12 @@
         },
         "geometry": {
           "modelVersion": 1,
-          "reach": 0.47,
+          "reach": 0.411,
           "stack": 0.63,
           "headTubeLength": 0.11,
-          "headTubeAngle": 1.1344640137963142,
-          "forkLength": 0.5034457121574,
-          "forkOffset": 0.05,
+          "headTubeAngle": 1.2043,
+          "forkLength": 0.527845,
+          "forkOffset": 0.03,
           "seatTubeLength": 0.322,
           "seatTubeAngle": 1.3264502315156903,
           "saddleHeight": 0.46,
@@ -215,6 +464,145 @@
           "handlebarOffsetY": 0.03
         }
       }
+    },
+    "readOnly": true,
+    "speedWindow": null
+  },
+  {
+    "id": "bike-dj-26",
+    "category": "bike",
+    "name": "26 dirt jump",
+    "tags": ["bike", "dirt-jump", "hardtail"],
+    "note": "Short, low dirt jumper with a stiff 100 mm fork.",
+    "patch": {
+      "bike": {
+        "frameType": "hardtail",
+        "wheelSize": 26,
+        "wheelbase": 1.04,
+        "chainstay": 0.38,
+        "bbHeight": 0.315,
+        "mass": 12.2,
+        "rearShock": null,
+        "fork": {
+          "travel": 0.1,
+          "sag": 0.02,
+          "springRate": 26000,
+          "damping": 1700
+        },
+        "geometry": {
+          "modelVersion": 1,
+          "reach": 0.3876,
+          "stack": 0.6,
+          "headTubeLength": 0.1,
+          "headTubeAngle": 1.2043,
+          "forkLength": 0.543685,
+          "forkOffset": 0.045,
+          "seatTubeLength": 0.3,
+          "seatTubeAngle": 1.2741,
+          "saddleHeight": 0.4,
+          "saddleSetback": 0,
+          "crankLength": 0.17,
+          "handlebarOffsetX": 0.04,
+          "handlebarOffsetY": 0.05
+        }
+      },
+      "name": "26 dirt jump"
+    },
+    "readOnly": true,
+    "speedWindow": null
+  },
+  {
+    "id": "bike-enduro-29",
+    "category": "bike",
+    "name": "29 enduro",
+    "tags": ["bike", "enduro", "full-suspension"],
+    "note": "Long, slack 160/170 mm full-suspension bike.",
+    "patch": {
+      "bike": {
+        "frameType": "full",
+        "wheelSize": 29,
+        "wheelbase": 1.27,
+        "chainstay": 0.445,
+        "bbHeight": 0.345,
+        "mass": 15.8,
+        "rearShock": {
+          "travel": 0.16,
+          "sag": 0.048,
+          "springRate": 20000,
+          "damping": 1800
+        },
+        "fork": {
+          "travel": 0.17,
+          "sag": 0.045,
+          "springRate": 18500,
+          "damping": 1350
+        },
+        "geometry": {
+          "modelVersion": 1,
+          "reach": 0.4851,
+          "stack": 0.635,
+          "headTubeLength": 0.115,
+          "headTubeAngle": 1.1257,
+          "forkLength": 0.583707,
+          "forkOffset": 0.044,
+          "seatTubeLength": 0.43,
+          "seatTubeAngle": 1.3439,
+          "saddleHeight": 0.47,
+          "saddleSetback": 0,
+          "crankLength": 0.165,
+          "handlebarOffsetX": 0.04,
+          "handlebarOffsetY": 0.035
+        }
+      },
+      "name": "29 enduro"
+    },
+    "readOnly": true,
+    "speedWindow": null
+  },
+  {
+    "id": "bike-trail-275",
+    "category": "bike",
+    "name": "27.5 trail",
+    "tags": ["bike", "trail", "full-suspension"],
+    "note": "140/150 mm full-suspension all-rounder.",
+    "patch": {
+      "bike": {
+        "frameType": "full",
+        "wheelSize": 27.5,
+        "wheelbase": 1.2,
+        "chainstay": 0.43,
+        "bbHeight": 0.335,
+        "mass": 14.2,
+        "rearShock": {
+          "travel": 0.14,
+          "sag": 0.04,
+          "springRate": 22000,
+          "damping": 1700
+        },
+        "fork": {
+          "travel": 0.15,
+          "sag": 0.038,
+          "springRate": 20000,
+          "damping": 1400
+        },
+        "geometry": {
+          "modelVersion": 1,
+          "reach": 0.4458,
+          "stack": 0.62,
+          "headTubeLength": 0.11,
+          "headTubeAngle": 1.1432,
+          "forkLength": 0.57575,
+          "forkOffset": 0.044,
+          "seatTubeLength": 0.42,
+          "seatTubeAngle": 1.3265,
+          "saddleHeight": 0.46,
+          "saddleSetback": 0,
+          "crankLength": 0.17,
+          "handlebarOffsetX": 0.045,
+          "handlebarOffsetY": 0.03
+        }
+      },
+      "name": "27.5 trail"
     },
     "readOnly": true,
     "speedWindow": null
@@ -305,6 +693,159 @@
           }
         ]
       }
+    },
+    "readOnly": true,
+    "speedWindow": null
+  },
+  {
+    "id": "movement-centered",
+    "category": "movement",
+    "name": "Stay centered",
+    "tags": ["movement", "neutral", "beginner"],
+    "note": "Holds a balanced attack position from approach to flight.",
+    "patch": {
+      "poseClip": {
+        "name": "Stay centered",
+        "interpolation": "cubic",
+        "keys": [
+          {
+            "s": -6,
+            "label": "Attack",
+            "targets": {
+              "knee": 0.35,
+              "hip": -0.55,
+              "spine": 0.8
+            }
+          },
+          {
+            "s": 0,
+            "label": "Lip",
+            "targets": {
+              "knee": 0.35,
+              "hip": -0.55,
+              "spine": 0.8
+            }
+          },
+          {
+            "s": 4,
+            "label": "Flight",
+            "targets": {
+              "knee": 0.3,
+              "hip": -0.5,
+              "spine": 0.75
+            }
+          }
+        ]
+      },
+      "name": "Stay centered"
+    },
+    "readOnly": true,
+    "speedWindow": null
+  },
+  {
+    "id": "movement-soak",
+    "category": "movement",
+    "name": "Soak the lip",
+    "tags": ["movement", "soak", "speed-control"],
+    "note": "Absorbs the lip to keep the bike low and damp the pop.",
+    "patch": {
+      "poseClip": {
+        "name": "Soak the lip",
+        "interpolation": "cubic",
+        "keys": [
+          {
+            "s": -6,
+            "label": "Approach",
+            "targets": {
+              "knee": 0.3,
+              "hip": -0.5,
+              "spine": 0.75
+            }
+          },
+          {
+            "s": -1,
+            "label": "Ready",
+            "targets": {
+              "knee": 0.25,
+              "hip": -0.45,
+              "spine": 0.7
+            }
+          },
+          {
+            "s": 0.5,
+            "label": "Soak",
+            "targets": {
+              "knee": 0.5,
+              "hip": -0.75,
+              "spine": 0.95
+            }
+          },
+          {
+            "s": 4,
+            "label": "Recover",
+            "targets": {
+              "knee": 0.35,
+              "hip": -0.55,
+              "spine": 0.8
+            }
+          }
+        ]
+      },
+      "name": "Soak the lip"
+    },
+    "readOnly": true,
+    "speedWindow": null
+  },
+  {
+    "id": "movement-pump-landing",
+    "category": "movement",
+    "name": "Extend and absorb",
+    "tags": ["movement", "pop", "landing"],
+    "note": "Pops off the lip, extends in the air, then absorbs the landing.",
+    "patch": {
+      "poseClip": {
+        "name": "Extend and absorb",
+        "interpolation": "cubic",
+        "keys": [
+          {
+            "s": -6,
+            "label": "Load",
+            "targets": {
+              "knee": 0.45,
+              "hip": -0.7,
+              "spine": 0.95
+            }
+          },
+          {
+            "s": 0,
+            "label": "Pop",
+            "targets": {
+              "knee": 0.25,
+              "hip": -0.45,
+              "spine": 0.65
+            }
+          },
+          {
+            "s": 3,
+            "label": "Reach",
+            "targets": {
+              "knee": 0.25,
+              "hip": -0.45,
+              "spine": 0.65
+            }
+          },
+          {
+            "s": 7,
+            "label": "Absorb",
+            "targets": {
+              "knee": 0.5,
+              "hip": -0.75,
+              "spine": 0.9
+            }
+          }
+        ]
+      },
+      "name": "Extend and absorb"
     },
     "readOnly": true,
     "speedWindow": null
