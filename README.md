@@ -59,6 +59,12 @@ npm run verify                         # everything, in order
 `npm run benchmark:standard` measures WASM solve and cancel latency against fixed budgets
 (1 s and 250 ms) and exits non-zero when a budget is missed.
 
+## Releases
+
+The app version lives in `apps/web/package.json`; the header, saved scenario files and solver
+handshake all read it from there. Bump it for each release, for example
+`npm version 0.6.0 -w @bike-jumper/web --no-git-tag-version`.
+
 ## Layout
 
 - `crates/physics-core`: Rust core (terrain, pose and skeleton, two-body simulation, landing

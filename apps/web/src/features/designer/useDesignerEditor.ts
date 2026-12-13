@@ -15,6 +15,7 @@ import standardScenarioJson from "../../../../../tests/fixtures/scenarios/standa
 
 import { useAppServices } from "../../app/AppProviders";
 import { registerPoseTestControls, type PoseCheckpoint } from "../../test-hooks";
+import { versionManifest } from "../../app/version-manifest";
 import { selectScenarioState, selectStoreActions, useAppStore } from "../../state/store";
 import { feasiblePoseLimits, poseEnvelopeLimits, type PoseFeasibleLimits } from "./pose-limits";
 import {
@@ -159,7 +160,7 @@ export const useDesignerEditor = () => {
         }
 
         const manifest = await services.solverGateway.initialize(
-          "0.4.0",
+          versionManifest.app,
           defaultScenario.solver.solverVersion
         );
         if (!active) {

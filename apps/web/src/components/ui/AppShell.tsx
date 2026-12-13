@@ -1,6 +1,7 @@
 import { memo, type ReactNode } from "react";
 import { NavLink } from "react-router";
 
+import { versionManifest } from "../../app/version-manifest";
 import { Button } from "./Button";
 import { Status } from "./Status";
 
@@ -21,7 +22,7 @@ type AppShellProps = {
 const PrimaryNav = memo(() => (
   <>
     <NavLink className="product-mark" data-od-id="product-mark" to="/workbench">
-      JUMP LAB <span>2D · v0.4</span>
+      JUMP LAB <span>2D · v{versionManifest.app}</span>
     </NavLink>
     <nav className="primary-nav" data-od-id="primary-nav" aria-label="Primary">
       <NavLink to="/workbench">Workbench</NavLink>

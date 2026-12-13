@@ -49,3 +49,13 @@ jobs:
         with:
           name: verification-evidence
           path: test-results/verify
+
+      # Missing visual baselines are written next to the specs; commit these to add or refresh
+      # the Linux baselines CI compares against.
+      - name: Upload rendered visual baselines
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: visual-baselines-linux
+          path: tests/visual/**/*-linux.png
+          if-no-files-found: ignore

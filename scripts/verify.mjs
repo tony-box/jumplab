@@ -10,8 +10,10 @@ const outputDir = "test-results/verify";
 const prebuilt = { PLAYWRIGHT_PREBUILT: "1" };
 
 // Each artifact is built exactly once: WASM by build:physics, the web bundle (with test hooks,
-// which every browser check needs) by the web build. Later steps reuse them.
+// which every browser check needs) by the web build. Later steps reuse them. The web typecheck
+// imports the generated WASM bindings, so the physics build runs before the static checks.
 const steps = [
+  ["physics-build", "npm", ["run", "build:physics"]],
   ["static-checks", "npm", ["run", "check"]],
   ["rust-format", "cargo", ["fmt", "--check"]],
   [
@@ -19,7 +21,6 @@ const steps = [
     "cargo",
     ["clippy", "-p", "physics-core", "--all-targets", "--", "-D", "warnings"]
   ],
-  ["physics-build", "npm", ["run", "build:physics"]],
   ["web-build", "npm", ["run", "build"], { VITE_TEST_HOOKS: "1" }],
   ["rust-tests", "cargo", ["test", "-p", "physics-core", "--release"]],
   [
@@ -74,6 +75,8 @@ const steps = [
 
 mkdirSync(resolve(root, outputDir), { recursive: true });
 const writeSummary = (status, outcomes) => {
+  // Playwright clears test-results/ on every run, taking this directory with it.
+  mkdirSync(resolve(root, outputDir), { recursive: true });
   const path = resolve(root, outputDir, "quickstart-validation.json");
   writeFileSync(
     path,

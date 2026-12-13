@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
-  "serialNumber": "urn:uuid:3ad03bb7-47e6-4ad9-b561-71e5891156c2",
+  "serialNumber": "urn:uuid:d2a5fe57-ce95-4d99-8e72-2725a784c39e",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-09-02T18:49:52.648Z",
+    "timestamp": "2026-12-13T21:22:10.498Z",
     "component": {
       "type": "application",
       "name": "bike-jumper",
@@ -230,7 +230,7 @@
     },
     {
       "type": "library",
-      "name": "@babel/helper-compilation-targets/node_modules/lru-cache",
+      "name": "lru-cache",
       "version": "5.1.1",
       "licenses": [
         {
@@ -1922,7 +1922,7 @@
     },
     {
       "type": "library",
-      "name": "@eslint-community/eslint-utils/node_modules/eslint-visitor-keys",
+      "name": "eslint-visitor-keys",
       "version": "3.4.3",
       "licenses": [
         {
@@ -2210,6 +2210,24 @@
     },
     {
       "type": "library",
+      "name": "@isaacs/nonrecursive-glob-match",
+      "version": "1.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "BlueOak-1.0.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SRI",
+          "content": "sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw=="
+        }
+      ]
+    },
+    {
+      "type": "library",
       "name": "@jridgewell/gen-mapping",
       "version": "0.3.13",
       "licenses": [
@@ -2337,7 +2355,7 @@
     {
       "type": "library",
       "name": "@oxc-project/types",
-      "version": "0.146.0",
+      "version": "0.161.0",
       "licenses": [
         {
           "license": {
@@ -2348,7 +2366,7 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-XC0QsnnhVe7sLIWmYmdPw7x5P0h4W8vUU3Nv1ySgWXtvCz8NizoAEpGXA0sOYoJQV2Rl13LgURAHQ5cI5ILCSA=="
+          "content": "sha512-9vJdwWhmlmA/bqykS4fdREI7aDvCjoYucXAB8ARsIZWFLx/1NeNXhTPgQab6ZuDp99exJXBlY1mY/oJf7rXYqg=="
         }
       ]
     },
@@ -2372,8 +2390,8 @@
     },
     {
       "type": "library",
-      "name": "@rolldown/binding-android-arm-eabi",
-      "version": "1.2.5",
+      "name": "@remix-run/route-pattern",
+      "version": "0.22.1",
       "licenses": [
         {
           "license": {
@@ -2384,14 +2402,32 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-DLe/i+l8ynIBY7XEQ191TeZvCoowIGa18R+dIV30GW7DiOtp74i/xX8hs8GUjW5ARV7VZuie3d6AumSmCwbeRA=="
+          "content": "sha512-czdGJWh09Lapvcqt7Vb09KlrU2PhRJ8xQaI+AItTuD9aDJ5MAgxnS38lnys6Ll+6RJEqPiaUqTwIQhVLwFvv+w=="
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@rolldown/binding-android-arm-eabi",
+      "version": "1.4.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SRI",
+          "content": "sha512-XvouOmCwiV6erLhn4u3gtzT3RE/tXmtG+0HS4r7t1sbUmSLzK4ZUsi8/dexfb/jGEgmjdh+9vWjsOz6pjpHw0Q=="
         }
       ]
     },
     {
       "type": "library",
       "name": "@rolldown/binding-android-arm64",
-      "version": "1.2.5",
+      "version": "1.4.0",
       "licenses": [
         {
           "license": {
@@ -2402,14 +2438,14 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-zXcwKlQApYAOELHd8PwKDFkagYF9Wy4e0RJ+0qnzl9Pjnpj75TEG8ufv40p2J7kCEfwZAsNiuzRIyNNMWT38ig=="
+          "content": "sha512-Yp+iVZ3jPyljcLjH+0uJvcWZ4Gn92+hSoWyEJ76YL7LlPT1D5jxIdhi7tFdAJcszVVHn0bE3XnjWtoeMrQnGjA=="
         }
       ]
     },
     {
       "type": "library",
       "name": "@rolldown/binding-darwin-arm64",
-      "version": "1.2.5",
+      "version": "1.4.0",
       "licenses": [
         {
           "license": {
@@ -2420,14 +2456,14 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-dK4QakI42nzWgJT5sm4y4y/O//D4OxM75/cH28RLV+nzIN9AY+YsbuUVrUTjlLjXR6vpyxFbSsbmNuJ6BP9sww=="
+          "content": "sha512-vROGxLbehwpEJznzoVmAt6unArrRCBVTXAaBnldxHCASDhenMULoPjqZzkWwnQ3/20C/pERj/adTTr9PQynl6w=="
         }
       ]
     },
     {
       "type": "library",
       "name": "@rolldown/binding-darwin-x64",
-      "version": "1.2.5",
+      "version": "1.4.0",
       "licenses": [
         {
           "license": {
@@ -2438,14 +2474,14 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-fqSALaUu1Wjd1nK2uW2kJDWdLCc8lx1IcY+MTY26Aurfdx19anlzhqXOgCFbBFQnlFDTn4TC1/7Nz4Bl2mLP3A=="
+          "content": "sha512-A12NhHpNYUBQn6zyQ3Di58VvGdcJID2Knd0+fjOiEA9AnOYl/A4D61skc/J/2DNU4XUB6v59ALhuJQwPUFxXXw=="
         }
       ]
     },
     {
       "type": "library",
       "name": "@rolldown/binding-freebsd-x64",
-      "version": "1.2.5",
+      "version": "1.4.0",
       "licenses": [
         {
           "license": {
@@ -2456,14 +2492,14 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-/vCnNxlkxs9tKxNDcyWUePpJ/PgTzxIaVhoM5SmG8UV+GR/IcPam4VYxi7GIMo7PSDuNqlJqvprqii9NqqVCMw=="
+          "content": "sha512-JQEGbCIyh3JiOZwWd4R4AJUSo0g6f4jdsJIkgFizVqw/57rc8j4a3VAw8gJUehSXTH0ZDPSUJWTvuexqZj63lQ=="
         }
       ]
     },
     {
       "type": "library",
       "name": "@rolldown/binding-linux-arm-gnueabihf",
-      "version": "1.2.5",
+      "version": "1.4.0",
       "licenses": [
         {
           "license": {
@@ -2474,14 +2510,14 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-abk0NLA519LxRCszmbE0jYKuQ9YPocOXTiOXOo6Yr+YAT95VH+PtqYAjOJvGKt3viEd/x4qzabAlwd5bHOOARg=="
+          "content": "sha512-uIqIOaVL+fXepn9456vCfc6kd1Vej9juCiQHP55tifjtKOvl6k4zVTeEUNcJUHXCSSmDgcTuvMtQU8o9SaDQrQ=="
         }
       ]
     },
     {
       "type": "library",
       "name": "@rolldown/binding-linux-arm64-gnu",
-      "version": "1.2.5",
+      "version": "1.4.0",
       "licenses": [
         {
           "license": {
@@ -2492,14 +2528,14 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-Y7eALiJ8lr0M2HH103Js+g7V34wf6snlpZLAsHI90uLhr3PVlNsbFVAXJC9d/V6BnPyKtpSwI+NcB/RLxsQxuA=="
+          "content": "sha512-OLLIjbthXdV25tvt0t/Jg1lOQb3BIIBRd3FwBpIR8w5pLJW5RkWwEEU6izcmh8kTBFOz79MKukqNrt5BNuYLCw=="
         }
       ]
     },
     {
       "type": "library",
       "name": "@rolldown/binding-linux-arm64-musl",
-      "version": "1.2.5",
+      "version": "1.4.0",
       "licenses": [
         {
           "license": {
@@ -2510,14 +2546,14 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-xMvZgnbZg4YVnR/AX2b3oOPDTFYJvUVaJg5FedA/LuvexAtXibZQej4cnTkw3rjsJ/ggUROB64TdtETiim+FYA=="
+          "content": "sha512-m82cq/8eVjEwNHiqY50PWlMUH7H41PJVuj4B5i6oHjRLvst5uelqfE4ssd+pOcRW0bFn4cyzZ50gXimZghlwSg=="
         }
       ]
     },
     {
       "type": "library",
       "name": "@rolldown/binding-linux-ppc64-gnu",
-      "version": "1.2.5",
+      "version": "1.4.0",
       "licenses": [
         {
           "license": {
@@ -2528,14 +2564,14 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-GRjeqTUDHTo5GwntsLaAMcBahG3nlpjftXWZLN73HiYQlhwEowvarFgQnRnQZtIp4keXX7quXFbG38uPZBa2EA=="
+          "content": "sha512-PE0c4F0YSFEu8Ce0QnCoI63gtFQqT2WrJM2PGN3lcR0iXL6CNLMx9h2NrGf4nOWurIvjKBUx8SJ0ol11jNvj+Q=="
         }
       ]
     },
     {
       "type": "library",
       "name": "@rolldown/binding-linux-s390x-gnu",
-      "version": "1.2.5",
+      "version": "1.4.0",
       "licenses": [
         {
           "license": {
@@ -2546,14 +2582,14 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-vLNTR45F2Uwc8AufkNXPmB4VliaXs+FvcheEogIzOXzO4l+LzieXF5A/TWxLy5HtqpsRCHUfd0lPVrrdgXdLHQ=="
+          "content": "sha512-dZdyz6Jopus+HPoGUnFu+y2zJoBdueWw+WV1B3nOaKi//sUnxp6gjLNYlb/srfPnFR/aSX4n3JbdhclzZgDRDA=="
         }
       ]
     },
     {
       "type": "library",
       "name": "@rolldown/binding-linux-x64-gnu",
-      "version": "1.2.5",
+      "version": "1.4.0",
       "licenses": [
         {
           "license": {
@@ -2564,14 +2600,14 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-Mgj59/HTuYeK9Gz2MA+mBWKnHsAgkBSec15ZMb1st3oIfFbX7gCjOae7GydHhzcyQi9Z/7M1QuN9bR3oFqF0jQ=="
+          "content": "sha512-ORhO42q6+vHmpu9jns2WB3WoBYGLJLJYqtFJLRow0J+WqdGls0W6WTfYIPS6U0/j4JRzkcdH/KEAi1Pa83mcjQ=="
         }
       ]
     },
     {
       "type": "library",
       "name": "@rolldown/binding-linux-x64-musl",
-      "version": "1.2.5",
+      "version": "1.4.0",
       "licenses": [
         {
           "license": {
@@ -2582,14 +2618,14 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-mY8AP0/ichsbhAxGnLa3d3+MwV0EfgrPND2bplI3Ym8T6R2pJ0N87bvrKVwNXmdy3jnr6eQBecdqx/HMknBmpA=="
+          "content": "sha512-7vfFdVAExGFf2Kh9RDJKtID/M/p/BDohXjWXHonANmFu+cPgYqpTFjsm7KgBkKnBo1LYcz4yTn1QISl+W9GGzw=="
         }
       ]
     },
     {
       "type": "library",
       "name": "@rolldown/binding-openharmony-arm64",
-      "version": "1.2.5",
+      "version": "1.4.0",
       "licenses": [
         {
           "license": {
@@ -2600,14 +2636,32 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-8SLssA2oweAxyRgDp789ACfRb/3P+zNRJpzZxSizxF9m8NUDQ4+3xjo8ttjhVGGw6Qxb70oZiEtIjaKikCO7Yw=="
+          "content": "sha512-xR9cPk5OrPYlvVfbnI9VdomeeGweeuVAlcZ+KepplkhRkmG3+ySWW7tAvdPCfH0qXprZUSYUrK5zeGH8/YsyEw=="
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@rolldown/binding-wasm32-wasi",
+      "version": "1.4.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SRI",
+          "content": "sha512-Bi7qc/VJz4duyeXTJ1nI0HO/D+maonNcInrCFx3llXWWVJvZWRWpWUPNnGcdmf9X+cZtX0vJaFWC7dVUKFGpvw=="
         }
       ]
     },
     {
       "type": "library",
       "name": "@rolldown/binding-win32-arm64-msvc",
-      "version": "1.2.5",
+      "version": "1.4.0",
       "licenses": [
         {
           "license": {
@@ -2618,14 +2672,14 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-vGbruD5zquhoc8D9SViXgN2FBJtNdTyQ4DtG+SWiEGlJiAzoKcZ2xp+xuXCffhubVdt0NJlTZqkeRuERy7g8Cw=="
+          "content": "sha512-/MMbq8Mi+juPmbS28EBuGF9ehP3iN2ExyxuZFae8msWHV0bOsxGD4/9GS/awOTy351CakTPUMBWRHFXdKYjFgw=="
         }
       ]
     },
     {
       "type": "library",
       "name": "@rolldown/binding-win32-x64-msvc",
-      "version": "1.2.5",
+      "version": "1.4.0",
       "licenses": [
         {
           "license": {
@@ -2636,7 +2690,7 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-e/SXpgISz+IoqVcSSI0rx/d/he8zqLex+/rCWpnHpmVfmPIUjag9H6P7zotf0gJHwPUhQxZ/mF8tr6acebT9yw=="
+          "content": "sha512-5o9rlhYacTJjg6lmW/FxDNzVUhXja0OIsEZ0eexT5aauCaFlWu4bv5zCt2ZcXq3Wq2C6RWSEHjBemldmwIOj4A=="
         }
       ]
     },
@@ -2750,7 +2804,7 @@
     },
     {
       "type": "library",
-      "name": "@rollup/pluginutils/node_modules/estree-walker",
+      "name": "estree-walker",
       "version": "2.0.2",
       "licenses": [
         {
@@ -3272,7 +3326,7 @@
     },
     {
       "type": "library",
-      "name": "@testing-library/jest-dom/node_modules/dom-accessibility-api",
+      "name": "dom-accessibility-api",
       "version": "0.6.3",
       "licenses": [
         {
@@ -3591,6 +3645,78 @@
         {
           "alg": "SRI",
           "content": "sha512-ScaPdn1dQczgbl0QFTeTOmVHFULt394XJgOQNoyVhZ6r2vLnMLJfBPd53SB52T/3G36VI1/g2MZaX0cwDuXsfw=="
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@typescript-eslint/scope-manager",
+      "version": "8.75.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SRI",
+          "content": "sha512-c3F79eSLeoPUA1fHaazW9yaGGWms685tI776J97YYaQhcf+k5FggeOeQdc8TAkXixsSOMSbwFkCzCG21Dc/xeg=="
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@typescript-eslint/types",
+      "version": "8.75.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SRI",
+          "content": "sha512-bDZr54iF5Mv8+sgb4bMmR/mnEDW2MC8Ge0ZtCTWyHNOtNgYWrV4QzJsw6/pTXmpduX6TSKKExuX/ylh4rFIePg=="
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@typescript-eslint/visitor-keys",
+      "version": "8.75.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SRI",
+          "content": "sha512-uuz/zMKujKQzgU4k5ehS/H85l1tWgRq6W4Lk2YsQqPeNwM4YuiP1ri/jlhow3UZvGOdbVuphzKLojMml5YTEJQ=="
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "eslint-visitor-keys",
+      "version": "5.0.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SRI",
+          "content": "sha512-tD40eHxA35h0PEIZNeIjkHoDR4YjjJp34biM0mDvplBe//mB+IHCqHDGV7pxF+7MklTvighcCPPZC7ynWyjdTA=="
         }
       ]
     },
@@ -3975,7 +4101,7 @@
     {
       "type": "library",
       "name": "@vitest/expect",
-      "version": "4.1.11",
+      "version": "4.1.12",
       "licenses": [
         {
           "license": {
@@ -3986,14 +4112,14 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-VX2x5vNJXET47KAFzwERI+KRMtTTCSWTfSMKsW7JsUsXV4psq++e3DvZpuTDOpHcxytiDs6p2nhVb2tVDiiUYw=="
+          "content": "sha512-vFlTt+YEu9WBpNjdGayNmlMVzrWPi1+sv853/7t2FU7hpO5gAFBKHzQmkCq5Xjpr+evegF2994LQT3hF3mRlqQ=="
         }
       ]
     },
     {
       "type": "library",
       "name": "@vitest/mocker",
-      "version": "4.1.11",
+      "version": "4.1.12",
       "licenses": [
         {
           "license": {
@@ -4004,14 +4130,14 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-2XJVD55d1o5AZous5CCGKS74g/riOj9odEt2bQpCVZeblHyHdnMeFl4jl0XjU21stf4mbjUkew2eXQZt65g5CQ=="
+          "content": "sha512-fKShNpKZzupWZuY0z7egydvL0sqW4INEZBEExMBMAa6izlENEVHwoXgdaTCaBZ5fwlr4xf2o1wXC83n9RpO+NA=="
         }
       ]
     },
     {
       "type": "library",
       "name": "@vitest/pretty-format",
-      "version": "4.1.11",
+      "version": "4.1.12",
       "licenses": [
         {
           "license": {
@@ -4022,14 +4148,14 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-yiZzPbGTS9Sr/JpFl8zHrcIkAofNbFV6k21vIgQN/cY/oxZeXhJv5sc/MBJ5jFKWmWs+oJHw0UXLZjmf931+Vw=="
+          "content": "sha512-XW9O8+Mxx4VpCtkYdMJLZQQwsVryP9wk7cPKDxtXFfwSak6yRh5+2fep/Y0XF/ElBvJHq8bcYdi6aeuai0opZA=="
         }
       ]
     },
     {
       "type": "library",
       "name": "@vitest/runner",
-      "version": "4.1.11",
+      "version": "4.1.12",
       "licenses": [
         {
           "license": {
@@ -4040,14 +4166,14 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-LztvUgdwMNJMIkj3hQnnxiC2Xy1zNxq928W/xhjCLaNCzqTZOudjwbQf6v9IntZGPw132i2Lq2rgTRZHD3JHNw=="
+          "content": "sha512-NKlVKCr5QnCe8jijdMnmkpHHU+WTqiLFR6G0pHji9uRjXK9xJl1k1nTw6F3pOOj2PDcsDt2GKQMI7wIsaT491w=="
         }
       ]
     },
     {
       "type": "library",
       "name": "@vitest/snapshot",
-      "version": "4.1.11",
+      "version": "4.1.12",
       "licenses": [
         {
           "license": {
@@ -4058,14 +4184,14 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-pN7ikn1ON7h8ee4gIAp4AzyK+zBtJPzVbqOgu5LCEh4VaJVbPQcgYQYJIMGQPXVeJJq1fnfazis7a5pFNPahog=="
+          "content": "sha512-ko1y1Qgb/slzQ9mr+b89Cuqud8WG1TKtsPD8r7ZUBdvVOGt85Af2HwCqHujrhwJq95hs/9RM7fcAPg57o1vlzw=="
         }
       ]
     },
     {
       "type": "library",
       "name": "@vitest/spy",
-      "version": "4.1.11",
+      "version": "4.1.12",
       "licenses": [
         {
           "license": {
@@ -4076,14 +4202,14 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-apNa/prQy2qCeywhnixOHPRCgGNhvg7T4Dapfl1GahLp/R+uhBm5cPyFoNVyqsNd2h1nJxL6BqqdIjiABL60YA=="
+          "content": "sha512-RGq9x4JNGNTZHEJxvN0oSiJjeSCExm0n2gZKKJZHY9cX5AVA6M7VJILBT3ZJ/tJ/0J9uWT7fETV9/btoi//vSg=="
         }
       ]
     },
     {
       "type": "library",
       "name": "@vitest/utils",
-      "version": "4.1.11",
+      "version": "4.1.12",
       "licenses": [
         {
           "license": {
@@ -4094,7 +4220,7 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-zTCVGpyFsGWBhllOyKlTw/vnr6D9qxsfSDyfbyZmTyjHw5N/VuvzHpHoQjm2ZJzn4RJgx5w4r7V0er69CmLgPQ=="
+          "content": "sha512-Q3awXrwOfEV+qc3WmO5ONyE0yO7Q1gQ9/oyHxGLZ/pl7N3NO/ZztqQwKLuwMkV+CA1JYSIeO3gkHnRDIo4AVaA=="
         }
       ]
     },
@@ -4479,7 +4605,7 @@
     {
       "type": "library",
       "name": "brace-expansion",
-      "version": "1.1.18",
+      "version": "1.1.22",
       "licenses": [
         {
           "license": {
@@ -4490,7 +4616,7 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-Edep/X9fGqVNmzKBVsDYIOtD+z1tuezV70LBjdCst9Tqu76lsnvRiZ6oTic1n+/BIwX6QDGAO94PN4N2SADvtw=="
+          "content": "sha512-CKLDTuSsN0+r1ThM0WkzzBI7dnPI6xEGfa/JnVYIK9JNBA1N1NyPwXVHor//NKD/y3sDxp764sZdLhFK7pH8XQ=="
         }
       ]
     },
@@ -4623,7 +4749,7 @@
     {
       "type": "library",
       "name": "chai",
-      "version": "6.2.2",
+      "version": "6.3.0",
       "licenses": [
         {
           "license": {
@@ -4634,7 +4760,7 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-NUPRluOfOiTKBKvWPtSD4PhFvWCqOi0BGStNWs57X9js7XGTprSmFoz5F0tWhR4WPjNeR9jXqdC7/UpSJTnlRg=="
+          "content": "sha512-XWAtwJ6OHO+tj0EKCs0Y2UamnyOxseZWltU4x2U2wh8g4AigdjwvtUjvLP2tqkA/avxHEtzxNaqGq/YGNwckKg=="
         }
       ]
     },
@@ -4803,7 +4929,7 @@
     {
       "type": "library",
       "name": "cross-spawn",
-      "version": "7.0.6",
+      "version": "7.1.2",
       "licenses": [
         {
           "license": {
@@ -4814,7 +4940,7 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA=="
+          "content": "sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg=="
         }
       ]
     },
@@ -5576,6 +5702,24 @@
     },
     {
       "type": "library",
+      "name": "eslint-plugin-react-hooks",
+      "version": "7.1.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SRI",
+          "content": "sha512-f2I7Gw6JbvCexzIInuSbZpfdQ44D7iqdWX01FKLvrPgqxoE7oMj8clOfto8U6vYiz4yd5oKu39rRSVOe1zRu0g=="
+        }
+      ]
+    },
+    {
+      "type": "library",
       "name": "eslint-scope",
       "version": "8.4.0",
       "licenses": [
@@ -5829,7 +5973,7 @@
     {
       "type": "library",
       "name": "fast-uri",
-      "version": "3.1.6",
+      "version": "3.1.9",
       "licenses": [
         {
           "license": {
@@ -5840,7 +5984,7 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-7Ical1vFEMr0onbVzEDIreM22I4khW+fzyQPwvAFWBp1iwdshSZRsL4jjRvPG9JP1uiqMHRto+YU6R2/CzDz5Q=="
+          "content": "sha512-hS/0Wt3Ya043oKXs0sIxrMpKQITXhMLIrVAKKXi4gozGC9v7YRWVnXIZzjNPTO02M9BdxLCWqK1yRXgNziVyJQ=="
         }
       ]
     },
@@ -5900,8 +6044,8 @@
     },
     {
       "type": "library",
-      "name": "filelist/node_modules/brace-expansion",
-      "version": "2.1.4",
+      "name": "brace-expansion",
+      "version": "2.1.8",
       "licenses": [
         {
           "license": {
@@ -5912,13 +6056,13 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-hGfVzPxthbf3+2yjg/RBs60cB0FhqBS/zvdV/4wn4/BmN0bNMMHPc4V/BbFieqf1TKAGGAHnY4eSjajCl0f2Xg=="
+          "content": "sha512-BnlDzDYQoplTsZSvPi86CNzmbcb07X8ufR8fk1zivaiEJlXJkiq1MQyDCVmlWcsWbj6aWXqHnrwwevbrm/Saig=="
         }
       ]
     },
     {
       "type": "library",
-      "name": "filelist/node_modules/minimatch",
+      "name": "minimatch",
       "version": "5.1.9",
       "licenses": [
         {
@@ -6260,7 +6404,7 @@
     },
     {
       "type": "library",
-      "name": "glob/node_modules/balanced-match",
+      "name": "balanced-match",
       "version": "4.0.4",
       "licenses": [
         {
@@ -6278,8 +6422,8 @@
     },
     {
       "type": "library",
-      "name": "glob/node_modules/brace-expansion",
-      "version": "5.0.9",
+      "name": "brace-expansion",
+      "version": "5.1.4",
       "licenses": [
         {
           "license": {
@@ -6290,13 +6434,13 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-ScQ4IuvIEF1TMlP7Zt+vjJ//9zlPb2SDcxWxM3bk8s6t6GGdJ7KO1dCcTidOPJKePW30LE/2cT7wCyPho9/Wxg=="
+          "content": "sha512-67xbBmHsLUybwUsV3GakzDq/IcaE7bdwqj3BVasf47RkxthHS8jWUTDVydoODGiIUJbsgqDlII9SAIA83YlfHQ=="
         }
       ]
     },
     {
       "type": "library",
-      "name": "glob/node_modules/minimatch",
+      "name": "minimatch",
       "version": "10.2.6",
       "licenses": [
         {
@@ -6507,6 +6651,42 @@
         {
           "alg": "SRI",
           "content": "sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A=="
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "hermes-estree",
+      "version": "0.25.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SRI",
+          "content": "sha512-0wUoCcLp+5Ev5pDW2OriHC2MJCbwLwuRx+gAqMTOkGKJJiBCLjtrvy4PWUGn6MIVefecRpzoOZ/UV6iGdOr+Cw=="
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "hermes-parser",
+      "version": "0.25.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SRI",
+          "content": "sha512-6pEjquH3rqaI6cYAXYPcz9MS4rY6R4ngRgrgfDshRptUZIc3lw0MCIJIGDj9++mfySOuPTHB4nrSW99BCvOPIA=="
         }
       ]
     },
@@ -7287,7 +7467,7 @@
     {
       "type": "library",
       "name": "js-yaml",
-      "version": "4.3.1",
+      "version": "4.3.3",
       "licenses": [
         {
           "license": {
@@ -7298,7 +7478,7 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-CY6crGq313MX8GkwvB7tzgp99vjQxY1++5y10/BKN/GUfHqWaOGQMNZkBvqSzsZKWk/ijwHlWzzkLulsGHhjWQ=="
+          "content": "sha512-Ba8qCsNXxvfnGJyExbqwstn5IFwq8XC2HkzWmJasttDy0B+wDPhZ6CfwcSpSUcgjChic8VBPQG0yumFhofT0rQ=="
         }
       ]
     },
@@ -7953,7 +8133,7 @@
     {
       "type": "library",
       "name": "nanoid",
-      "version": "3.3.18",
+      "version": "3.3.20",
       "licenses": [
         {
           "license": {
@@ -7964,7 +8144,25 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-DTg4MJbGMWkfi6VZFdNt2/caMbQy4Ou+Op/hJQvGEWcnVfoA1QA+xzRKAzw9jD6+GVOOeYr/mIcuDSdug6F6+w=="
+          "content": "sha512-uKdg2G3GNCKQn9byYOpxbGqrT2fGO5KRt5J/8b3pok8rT6qxGWF6hxMyJiEYtAf+FVyYuD9hRaDqX5uPFYJ4ZQ=="
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "napi-windows-process-start-time",
+      "version": "0.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SRI",
+          "content": "sha512-zHxhzKsIFu3elch3eFw69WEUGc79DFhbc3nD/WEOzWL/pFFLZRW13EHnuO0c+0YjncE5uCaS9ICHxOBXkb6vPw=="
         }
       ]
     },
@@ -8385,7 +8583,7 @@
     {
       "type": "library",
       "name": "postcss",
-      "version": "8.5.26",
+      "version": "8.5.35",
       "licenses": [
         {
           "license": {
@@ -8396,7 +8594,7 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-u82N74LFzG8ca+dD8puPnplTXoGH4fTPpVGuIbt36G3qvNlkvfD0lEAZSxaly3KX8TS/L1A1gsCEmvKmBcVbkQ=="
+          "content": "sha512-BcO2AITrmcLMT9E6ePMePF2b8zIO3bDQrwcojnCZFncJ0V5cdITS09TOST7mj1wm/lCCMPmwkYUX3kY5zdLifA=="
         }
       ]
     },
@@ -8474,7 +8672,7 @@
     },
     {
       "type": "library",
-      "name": "pretty-format/node_modules/ansi-styles",
+      "name": "ansi-styles",
       "version": "5.2.0",
       "licenses": [
         {
@@ -8565,7 +8763,7 @@
     {
       "type": "library",
       "name": "react-router",
-      "version": "8.3.0",
+      "version": "8.5.4",
       "licenses": [
         {
           "license": {
@@ -8576,7 +8774,7 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-qyPMvW83jGIct3yiieisxdk9M745anqhpIMKN5m1t6yBMfgVPpt77aHOqs5fUlEJRMCGffg9BaQLH9oPVOL7xQ=="
+          "content": "sha512-3ZBpdF373JnGSbLLCleX0lLtBlazee2wglvSiyA1R0WARYs/hXHgWpkvkPBaysDYXnAYtRoaOsZtrwAV5SrQlQ=="
         }
       ]
     },
@@ -8781,7 +8979,7 @@
     {
       "type": "library",
       "name": "rolldown",
-      "version": "1.2.5",
+      "version": "1.4.0",
       "licenses": [
         {
           "license": {
@@ -8792,7 +8990,7 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-VD2IE5PUG4Oj8zz2VGykiYd5wbnjdIiSsNQb8Qu5B+noEp+A78mu2iVvpp27g8es14Tk9rofNs5Tku9iQCS4fA=="
+          "content": "sha512-Ta8smLdthVphb6Zmlyv4YisqDiIYDEbBq1YredOKKeZ2BiA20iQNdXH2Ox6k8y0g+sqH3JOu46rvnaU2MmO8nQ=="
         }
       ]
     },
@@ -8925,7 +9123,7 @@
     {
       "type": "library",
       "name": "serialize-javascript",
-      "version": "7.1.0",
+      "version": "7.1.5",
       "licenses": [
         {
           "license": {
@@ -8936,7 +9134,7 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-RNEqWOyhhUQYN9V1GfHwu9AR/g+NTciH6Z5u3/no6X3/w+04J2lVDL+svFQVXgXrEGBMG2puMVN3gq2SNGuTGw=="
+          "content": "sha512-8YxzXvpSvNitephSjF3hUd6xaNJJx8IPXFldxorGn38OqGkRzzSjtzoa2R5BD54jZrZ7kIb3df+oeOzWXEQ+bw=="
         }
       ]
     },
@@ -9177,7 +9375,7 @@
     {
       "type": "library",
       "name": "source-map-js",
-      "version": "1.2.1",
+      "version": "1.3.0",
       "licenses": [
         {
           "license": {
@@ -9188,7 +9386,7 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-UXWMKhLOwVKb728IUtQPXxfYU+usdybtUrK/8uGE8CQMvrhOpwvzDBwj0QhSL7MQc7vIsISBG8VQ8+IDQxpfQA=="
+          "content": "sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q=="
         }
       ]
     },
@@ -9212,7 +9410,7 @@
     },
     {
       "type": "library",
-      "name": "source-map-support/node_modules/source-map",
+      "name": "source-map",
       "version": "0.6.1",
       "licenses": [
         {
@@ -9519,7 +9717,7 @@
     {
       "type": "library",
       "name": "terser",
-      "version": "5.50.0",
+      "version": "5.51.4",
       "licenses": [
         {
           "license": {
@@ -9530,7 +9728,7 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-CN9BVxWhgS/hRxtUMjtC2uRWSTcSfQFHMDWma6sKKfIivCD91sM+FOPfvwoaRMqCSrUpe1nv3jDamd9eEQ4y+w=="
+          "content": "sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw=="
         }
       ]
     },
@@ -9591,7 +9789,7 @@
     {
       "type": "library",
       "name": "tinyrainbow",
-      "version": "3.1.1",
+      "version": "3.2.1",
       "licenses": [
         {
           "license": {
@@ -9602,7 +9800,7 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-yau8yJdTt989Mm0Bd/236QnzEiPf2xLLTqUZRUJOo/3CB078LSwzei343DgtJVmfJKJE3TMINY1u42SQsP6mXw=="
+          "content": "sha512-r3yUlyWK2Y942xGPwo7OOb0Qsb6/XtFfcyZxbCbvHjhg5BsyjbWwaWIrubnOprzT22aJQo5JgC4ChRlg6AscgA=="
         }
       ]
     },
@@ -9675,6 +9873,24 @@
         {
           "alg": "SRI",
           "content": "sha512-bLVMLPtstlZ4iMQHpFHTR7GAGj2jxi8Dg0s2h2MafAE4uSWF98FC/3MomU51iQAMf8/qDUbKWf5GxuvvVcXEhw=="
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ts-api-utils",
+      "version": "2.5.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SRI",
+          "content": "sha512-OJ/ibxhPlqrMM0UiNHJ/0CKQkoKF243/AEmplt3qpRgkW8VG7IfOS41h7V8TjITqdByHzrjcS/2si+y4lIh8NA=="
         }
       ]
     },
@@ -9825,7 +10041,7 @@
     {
       "type": "library",
       "name": "undici",
-      "version": "7.29.0",
+      "version": "7.30.5",
       "licenses": [
         {
           "license": {
@@ -9836,7 +10052,7 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-IDxfleLmmbSskfWSUATiN1nfn2rDuvnMOqb5CWR92iIfojA0Ud+ulOAAEQ57LPr9rWmsreUyf5lwyao+7GNNVw=="
+          "content": "sha512-i3Q7zyqV+qOwVSWUtILr0mXTQt0oUevFobbyCKiQ2MZKgYufbel4+RtdTcfvFt89g0kIaLkTzuYsNZNrUNnwHA=="
         }
       ]
     },
@@ -10023,7 +10239,7 @@
     {
       "type": "library",
       "name": "vite",
-      "version": "8.2.2",
+      "version": "8.4.2",
       "licenses": [
         {
           "license": {
@@ -10034,7 +10250,7 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-cFKLV/PRgAUlIRm5WjMjJ86jrftzpqcgH+Us+DS8mI3CDNiH30Whrz8uHL3+MOLPAgqbMBAqWdAHAphOAM+z/Q=="
+          "content": "sha512-d4dCHvfwICKgIMhjM/z7jeDck0b8i/Wx+gXXKNPeJ/kWiwssd8b0euHVSV1AXPJfnT/WcTIaxsueWBemexUpzw=="
         }
       ]
     },
@@ -10058,7 +10274,7 @@
     },
     {
       "type": "library",
-      "name": "vite/node_modules/fsevents",
+      "name": "fsevents",
       "version": "2.3.3",
       "licenses": [
         {
@@ -10077,7 +10293,7 @@
     {
       "type": "library",
       "name": "vitest",
-      "version": "4.1.11",
+      "version": "4.1.12",
       "licenses": [
         {
           "license": {
@@ -10088,7 +10304,7 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-fhACrNXUidIbGSBr5FlbuBkO7VWC1ZyLl0DO4CU2DrQoAPxX84Ysxs+HeGQpii5lZWV1Q4gBZTTu49mF+A6Edw=="
+          "content": "sha512-5eWdz2yb3ajxWF3C8C4TjkXl7FGm3n2E/VlazALrQHzK7nYMSGFnCZto0bbPNl77AwkOZVLk0YnBAejUu0NiWA=="
         }
       ]
     },
@@ -10346,7 +10562,7 @@
     },
     {
       "type": "library",
-      "name": "workbox-build/node_modules/@apideck/better-ajv-errors",
+      "name": "@apideck/better-ajv-errors",
       "version": "0.3.7",
       "licenses": [
         {
@@ -10364,7 +10580,7 @@
     },
     {
       "type": "library",
-      "name": "workbox-build/node_modules/ajv",
+      "name": "ajv",
       "version": "8.20.0",
       "licenses": [
         {
@@ -10382,7 +10598,7 @@
     },
     {
       "type": "library",
-      "name": "workbox-build/node_modules/json-schema-traverse",
+      "name": "json-schema-traverse",
       "version": "1.0.0",
       "licenses": [
         {
@@ -10400,7 +10616,7 @@
     },
     {
       "type": "library",
-      "name": "workbox-build/node_modules/pretty-bytes",
+      "name": "pretty-bytes",
       "version": "5.6.0",
       "licenses": [
         {
@@ -10725,7 +10941,7 @@
     {
       "type": "library",
       "name": "zod",
-      "version": "4.4.3",
+      "version": "4.6.7",
       "licenses": [
         {
           "license": {
@@ -10736,7 +10952,25 @@
       "hashes": [
         {
           "alg": "SRI",
-          "content": "sha512-ytENFjIJFl2UwYglde2jchW2Hwm4GJFLDiSXWdTrJQBIN9Fcyp7n4DhxJEiWNAJMV1/BqWfW/kkg71UDcHJyTQ=="
+          "content": "sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg=="
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "zod-validation-error",
+      "version": "4.0.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SRI",
+          "content": "sha512-Q6/nZLe6jxuU80qb/4uJ4t5v2VEZ44lzQjPDhYJNztRQ4wyWc6VF3D3Kb/fAuPetZQnhS3hnajCf9CsWesghLQ=="
         }
       ]
     },
@@ -10755,6 +10989,258 @@
         {
           "alg": "SRI",
           "content": "sha512-MpSEjRiBkA9crSYeOUH32rJC7SVqAbm0Fqcqge/bUi2PPoLcBWKOsG+C8mevmpr8TwXHBVkChbbJiyvkE+i/3A=="
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@typescript-eslint/eslint-plugin",
+      "version": "8.75.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SRI",
+          "content": "sha512-v5P+L8ewNJEfnuJ7wxiSeBGsMc+iExY2nqAk5Yc57VPWBtZTh6PpNvnUlZ+KqqeWGPKjOe6S+aHkZVePCzrA/Q=="
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@typescript-eslint/parser",
+      "version": "8.75.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SRI",
+          "content": "sha512-mhMAw99nJSrdPR+UWSy7UDvBGpfMGE9hPujCEY1vmYKj4QHos5numYOkRn+5qRmHyKX5LVjBtHVNZZNU+rmHJQ=="
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@typescript-eslint/project-service",
+      "version": "8.75.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SRI",
+          "content": "sha512-3D9zcinMobQCS9X/hdSJORXEgdzG57172peZak1I3bJiHQaZqBFyhDWdf+oUUcnOtytrL/vCZGUqGF40QsfEIQ=="
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@typescript-eslint/tsconfig-utils",
+      "version": "8.75.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SRI",
+          "content": "sha512-e5qNxB9FM2WS11K68FG6wG8IOqu7chP+UF8a9iRE3qqUCn3xyJfTYtwV9UGkkjeYnIfRRhEKgAKLUuEJw/Wb5A=="
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@typescript-eslint/type-utils",
+      "version": "8.75.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SRI",
+          "content": "sha512-Btuk2h4MGSPwgwssHV7NNwhZMobMD6X37SMsIazKc83g4jDqocXsAlCaR0HZP/ro/pxsleEqpIUujWu7qZRnyQ=="
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@typescript-eslint/typescript-estree",
+      "version": "8.75.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SRI",
+          "content": "sha512-/YV664D7yeU8cQDrEFZTBJQYJVHcCBS1KF5SvpxBdrLlSxC1Y/UYFZ63sg5EvsKa4ttmyVtWJ6esDn0oiShwiw=="
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "@typescript-eslint/utils",
+      "version": "8.75.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SRI",
+          "content": "sha512-VEYPv7w9qaqhXWmrueSMdKvlMUyPKYzXuIaJNQsns/l/fcS/2mZ3RmL1RyW9fnO3Q+odgu7SF/Qv1idQigaAlQ=="
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "balanced-match",
+      "version": "4.0.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SRI",
+          "content": "sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA=="
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "brace-expansion",
+      "version": "5.1.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SRI",
+          "content": "sha512-67xbBmHsLUybwUsV3GakzDq/IcaE7bdwqj3BVasf47RkxthHS8jWUTDVydoODGiIUJbsgqDlII9SAIA83YlfHQ=="
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ignore",
+      "version": "7.0.17",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SRI",
+          "content": "sha512-0c3zcBRlWmcKhcIQWckzkYncJRv5HHB8O32wO/FcWL8DDXWDJgiEF6SX9ThbTv5h/eZ+xJK+VvDjjQ+cQJhp3Q=="
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "minimatch",
+      "version": "11.0.13",
+      "licenses": [
+        {
+          "license": {
+            "id": "BlueOak-1.0.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SRI",
+          "content": "sha512-TWcAlkmh2ownNpGJH476QHAIPg4OOf/tp1RsGS6xsvdc9xmrhRvImOZamqTrcW6z22e/DAuMnGwGPS0loIE88w=="
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "semver",
+      "version": "7.8.6",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SRI",
+          "content": "sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw=="
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "typescript",
+      "version": "6.0.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SRI",
+          "content": "sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw=="
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "typescript-eslint",
+      "version": "8.75.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SRI",
+          "content": "sha512-78XFXqlBBqxVTIeaGGx4bRah1MR7c+QOofHwMYbb7stqu81k1ZN05e9/jF6LocJO79iYbh8omJieVyybXbYmzQ=="
         }
       ]
     }
