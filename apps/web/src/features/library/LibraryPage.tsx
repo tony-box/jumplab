@@ -8,14 +8,15 @@ import { PresetTables } from "./PresetTables";
 import { useLibrary } from "./useLibrary";
 
 const tabOptions: Array<{
-  value: "jump" | "rider" | "bike" | "movement";
+  value: "jump" | "rider" | "bike" | "movement" | "setup";
   label: string;
   id: string;
 }> = [
   { value: "jump", label: "Jumps", id: "view-jumps" },
   { value: "rider", label: "Riders", id: "view-riders" },
   { value: "bike", label: "Bikes", id: "view-bikes" },
-  { value: "movement", label: "Moves", id: "view-moves" }
+  { value: "movement", label: "Moves", id: "view-moves" },
+  { value: "setup", label: "Setups", id: "view-setups" }
 ];
 
 export const LibraryPage = () => {
@@ -35,8 +36,9 @@ export const LibraryPage = () => {
         <header className="library-header">
           <h1>Scenario library</h1>
           <p>
-            Search immutable jump, rider, bike, and movement presets. Load or duplicate any preset
-            into an editable scenario, then refine its bike and movement in Designer.
+            Search immutable jump, rider, bike, and movement presets, or a complete setup that
+            combines all four at a speed that lands cleanly. Load or duplicate any preset into an
+            editable scenario, then refine its bike and movement in Designer.
           </p>
           <Link className="btn" to="/designer">
             Open Designer
@@ -197,6 +199,25 @@ export const LibraryPage = () => {
                 />
               ) : (
                 <p className="empty-state">No movement presets match this filter.</p>
+              )}
+            </section>
+
+            <section
+              id="view-setups"
+              data-od-id="view-setups"
+              hidden={library.category !== "setup"}
+              className="library-view"
+            >
+              {library.results.length > 0 ? (
+                <PresetTables
+                  category="setup"
+                  presets={library.results}
+                  scenarios={library.previews}
+                  onLoad={(presetId) => void library.loadPreset(presetId)}
+                  onDuplicate={(presetId) => void library.duplicatePreset(presetId)}
+                />
+              ) : (
+                <p className="empty-state">No setups match this filter.</p>
               )}
             </section>
           </>

@@ -135,7 +135,7 @@ export const presetPatchSchema = z.record(z.string(), z.unknown());
 export const presetSchema = z
   .object({
     id: z.string().min(1),
-    category: z.enum(["jump", "rider", "bike", "movement"]),
+    category: z.enum(["jump", "rider", "bike", "movement", "setup"]),
     name: z.string().min(1),
     tags: z.array(z.string().min(1)),
     note: z.string().min(1),

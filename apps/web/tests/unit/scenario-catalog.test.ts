@@ -7,6 +7,7 @@ import type {
 } from "../../../../../packages/schema/src/index";
 import { createDemoFixtures } from "../../../../tests/fixtures/ui/demo-fixtures";
 import { createScenarioCatalog } from "../../src/features/library/scenario-catalog";
+import { expandSetups, presetCatalog } from "../../src/features/library/presets";
 
 const fixtures = createDemoFixtures();
 
@@ -82,7 +83,7 @@ describe("scenario catalog", () => {
     expect(jumpMatches[0]?.id).toBe("jump-reference");
 
     const counts = await catalog.count("late");
-    expect(counts).toEqual({ jump: 0, rider: 0, bike: 0, movement: 1 });
+    expect(counts).toEqual({ jump: 0, rider: 0, bike: 0, movement: 1, setup: 0 });
   });
 
   it("loads scenarios from immutable presets and does not mutate source records", async () => {
@@ -174,6 +175,101 @@ describe("scenario catalog", () => {
     expect(jump.entry.speed).toBe(9.5);
     expect(jump.rider).toEqual(base.rider);
     expect(jump.bike).toEqual(base.bike);
+  });
+
+  it("expands setups from their component presets and loads every section at once", async () => {
+    const base = fixtures.createScenario();
+    const components: Preset[] = [
+      makePreset({
+        id: "jump-small",
+        category: "jump",
+        name: "Small table",
+        patch: { jump: { gap: 3 }, entry: { speed: 6, startX: -4 } }
+      }),
+      makePreset({
+        id: "rider-light",
+        category: "rider",
+        name: "Light",
+        patch: { rider: { mass: 55 } }
+      }),
+      makePreset({
+        id: "bike-heavy",
+        category: "bike",
+        name: "Heavy",
+        patch: { bike: { mass: 18 } }
+      }),
+      makePreset({
+        id: "move-linear",
+        category: "movement",
+        name: "Linear",
+        patch: { poseClip: { interpolation: "linear" } }
+      })
+    ];
+    const [setup] = expandSetups(components, [
+      {
+        id: "setup-small",
+        name: "Small session",
+        tags: ["setup"],
+        note: "Everything together",
+        components: {
+          jump: "jump-small",
+          rider: "rider-light",
+          bike: "bike-heavy",
+          movement: "move-linear"
+        },
+        entrySpeed: 6.4,
+        speedWindow: measuredWindow
+      }
+    ]);
+    expect(setup?.category).toBe("setup");
+    expect(setup?.patch.entry).toEqual({ speed: 6.4, startX: -4 });
+
+    const catalog = createScenarioCatalog({
+      baseScenario: base,
+      presets: [...components, setup as Preset],
+      solverGateway: { analyzeSpeedWindow: vi.fn().mockResolvedValue(unavailableWindow) }
+    });
+    const [listed] = await catalog.list("setup");
+    expect(listed?.speedWindow).toEqual(measuredWindow);
+
+    const loaded = await catalog.load("setup-small", base);
+    expect(loaded.id).toBe(base.id);
+    expect(loaded.jump.gap).toBe(3);
+    expect(loaded.entry).toEqual({ speed: 6.4, startX: -4 });
+    expect(loaded.rider.mass).toBe(55);
+    expect(loaded.bike.mass).toBe(18);
+    expect(loaded.poseClip.interpolation).toBe("linear");
+    expect(loaded.solver).toEqual(base.solver);
+
+    expect(() =>
+      expandSetups(components, [
+        {
+          id: "setup-broken",
+          name: "Broken",
+          tags: [],
+          note: "Names a rider as its bike",
+          components: {
+            jump: "jump-small",
+            rider: "rider-light",
+            bike: "rider-light",
+            movement: "move-linear"
+          },
+          entrySpeed: 6,
+          speedWindow: null
+        }
+      ])
+    ).toThrow(/bike preset rider-light/);
+  });
+
+  it("ships setups that reference real component presets", () => {
+    const setups = presetCatalog.filter((preset) => preset.category === "setup");
+    expect(setups.length).toBeGreaterThan(0);
+    for (const setup of setups) {
+      expect(setup.speedWindow?.status).toBe("measured");
+      for (const key of ["jump", "entry", "rider", "bike", "poseClip"]) {
+        expect(setup.patch).toHaveProperty(key);
+      }
+    }
   });
 
   it("duplicates presets into a new scenario identity without mutating the original", async () => {

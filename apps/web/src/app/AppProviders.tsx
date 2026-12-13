@@ -16,7 +16,7 @@ import type { ValidationSuiteSnapshot } from "../features/validation/validation-
 const emptyScenarioCatalog: ScenarioCatalog = {
   list: async () => [],
   search: async () => [],
-  count: async () => ({ jump: 0, rider: 0, bike: 0, movement: 0 }),
+  count: async () => ({ jump: 0, rider: 0, bike: 0, movement: 0, setup: 0 }),
   getById: async () => null,
   create: async () => {
     throw createUnsupportedServiceError("ScenarioCatalog.create");

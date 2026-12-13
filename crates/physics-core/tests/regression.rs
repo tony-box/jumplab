@@ -16,3 +16,5 @@ mod pose_clearance;
 mod pose_edit;
 #[path = "regression/pose_geometry.rs"]
 mod pose_geometry;
+#[path = "regression/presets.rs"]
+mod presets;

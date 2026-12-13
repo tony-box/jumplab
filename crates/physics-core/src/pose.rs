@@ -495,6 +495,11 @@ pub fn validate_pose_sample(
                 continue;
             }
 
+            // The shank ends at the ankle, which sits on the pedal by construction.
+            if rider_shape.part == "leftShank" && bike_shape.part == "pedalForward" {
+                continue;
+            }
+
             if rider_shape.part == "pelvis" && bike_shape.part == "topTube" {
                 continue;
             }
@@ -844,7 +849,7 @@ fn is_lateral_limb_central_tube_projection(rider_part: &str, bike_part: &str) ->
         "leftThigh" | "leftShank" | "leftUpperArm" | "leftForearm"
     ) && matches!(
         bike_part,
-        "topTube" | "downTube" | "seatTube" | "chainstay" | "seatstay"
+        "topTube" | "downTube" | "seatTube" | "chainstay" | "seatstay" | "rearShock"
     )
 }
 

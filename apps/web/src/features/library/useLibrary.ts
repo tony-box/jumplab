@@ -23,7 +23,8 @@ const defaultCounts: LibraryCounts = {
   jump: 0,
   rider: 0,
   bike: 0,
-  movement: 0
+  movement: 0,
+  setup: 0
 };
 
 const isEditableElement = (value: EventTarget | null): boolean => {
