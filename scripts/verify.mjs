@@ -75,6 +75,8 @@ const steps = [
 
 mkdirSync(resolve(root, outputDir), { recursive: true });
 const writeSummary = (status, outcomes) => {
+  // Playwright clears test-results/ on every run, taking this directory with it.
+  mkdirSync(resolve(root, outputDir), { recursive: true });
   const path = resolve(root, outputDir, "quickstart-validation.json");
   writeFileSync(
     path,
