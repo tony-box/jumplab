@@ -80,7 +80,7 @@
       "title": "Web app dependency baselines",
       "source": "apps/web/package.json",
       "observedAt": "2026-08-24",
-      "claim": "React 19.2.8, React Router 8.3.0, Vite 8.2.2, Dexie 4.4.5, Zustand 5.0.15, and Zod 4.4.3 are pinned."
+      "claim": "React 19.2.8, React Router 8.5.4, Vite 8.4.2, Dexie 4.4.5, Zustand 5.0.15, and Zod 4.4.3 are pinned."
     },
     {
       "id": "ev-pkg-physics",

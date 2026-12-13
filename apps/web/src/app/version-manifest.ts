@@ -26,5 +26,5 @@ export const versionManifest = Object.freeze({
     "suspension compression",
     "articulated limb dynamics"
   ]),
-  dependencies: Object.freeze({ react: "19.2.8", vite: "8.2.2", rapier2d: "0.35.2" })
+  dependencies: Object.freeze({ react: "19.2.8", vite: "8.4.2", rapier2d: "0.35.2" })
 });
